@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Profile - Fresh Grocery</title>
+    <link rel="stylesheet" href="../Style/style.css">
+    <link rel="icon" type="image/x-icon" href="/UI/favicon.ico">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <a href="home.html" class="logo">
+            <img src="/UI/favicon.ico" alt="Logo" class="logo-img">
+            Fresh Grocery
+        </a>
+        <div class="nav-links">
+            <a href="home.html">Home</a>
+            <a href="profile.html" class="active">My Profile</a>
+            <a href="cart.html">Cart (<span class="cart-count">0</span>)</a>
+        </div>
+        <div class="auth-links">
+            <a href="login.html" class="login-btn">Login</a>
+            <a href="register.html" class="register-btn">Register</a>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="container">
+        <h1 class="page-title">My Profile</h1>
+
+        <div class="profile-container">
+            <!-- Customer Name Display -->
+            <div class="customer-name" id="customerName">
+                Loading...
+            </div>
+
+            <!-- Profile Details Form -->
+            <div class="profile-details">
+                <div class="detail-group">
+                    <label for="customerId">Customer ID</label>
+                    <input type="text" id="customerId" disabled readonly>
+                </div>
+
+                <div class="detail-group">
+                    <label for="firstName">First Name <span class="required">*</span></label>
+                    <input type="text" id="firstName" disabled>
+                    <div id="firstNameError" class="error-message"></div>
+                </div>
+
+                <div class="detail-group">
+                    <label for="lastName">Last Name <span class="required">*</span></label>
+                    <input type="text" id="lastName" disabled>
+                    <div id="lastNameError" class="error-message"></div>
+                </div>
+
+                <div class="detail-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" disabled readonly>
+                    <div id="emailError" class="error-message"></div>
+                </div>
+
+                <div class="detail-group">
+                    <label for="phone">Phone Number <span class="required">*</span></label>
+                    <input type="tel" id="phone" disabled maxlength="10">
+                    <div id="phoneError" class="error-message"></div>
+                </div>
+
+                <div class="detail-group">
+                    <label for="gender">Gender</label>
+                    <select id="gender" disabled>
+                        <option value="Male">Male</option>
+                        <option value="Female">Female</option>
+                        <option value="Other">Other</option>
+                    </select>
+                </div>
+
+                <div class="detail-group">
+                    <label for="dateOfBirth">Date of Birth</label>
+                    <input type="date" id="dateOfBirth" disabled>
+                    <div id="dateOfBirthError" class="error-message"></div>
+                </div>
+
+                <div class="detail-group">
+                    <label for="address">Address <span class="required">*</span></label>
+                    <input type="text" id="address" disabled>
+                    <div id="addressError" class="error-message"></div>
+                </div>
+
+                <div class="detail-group">
+                    <label for="city">City <span class="required">*</span></label>
+                    <input type="text" id="city" disabled>
+                    <div id="cityError" class="error-message"></div>
+                </div>
+
+                <div class="detail-group">
+                    <label for="state">State <span class="required">*</span></label>
+                    <input type="text" id="state" disabled>
+                    <div id="stateError" class="error-message"></div>
+                </div>
+
+                <div class="detail-group">
+                    <label for="pincode">Pincode <span class="required">*</span></label>
+                    <input type="text" id="pincode" disabled maxlength="6">
+                    <div id="pincodeError" class="error-message"></div>
+                </div>
+            </div>
+
+            <!-- Action Buttons -->
+            <div class="profile-buttons">
+                <button id="updateBtn" class="btn btn-primary" onclick="enableProfileEdit()">
+                    Update
+                </button>
+                <button id="saveBtn" class="btn btn-success" onclick="saveProfile()" style="display: none;">
+                    Save
+                </button>
+                <button id="cancelBtn" class="btn btn-cancel" onclick="cancelProfileEdit()" style="display: none;">
+                    Cancel
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="../Script/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Cart - Fresh Grocery</title>
+    <link rel="stylesheet" href="../Style/style.css">
+    <link rel="icon" type="image/x-icon" href="/UI/favicon.ico">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <a href="home.html" class="logo">
+            <img src="/UI/favicon.ico" alt="Logo" class="logo-img">
+            Fresh Grocery
+        </a>
+        <div class="nav-links">
+            <a href="home.html">Home</a>
+            <a href="profile.html">My Profile</a>
+            <a href="cart.html" class="active">Cart (<span class="cart-count">0</span>)</a>
+        </div>
+        <div class="auth-links">
+            <a href="login.html" class="login-btn">Login</a>
+            <a href="register.html" class="register-btn">Register</a>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="container">
+        <h1 class="page-title">My Cart</h1>
+
+        <!-- Cart Container - Content loaded dynamically -->
+        <div id="cartContainer">
+            <!-- Cart items or empty state will be loaded here -->
+        </div>
+    </div>
+
+    <script src="../Script/app.js"></script>
+</body>
+</html>

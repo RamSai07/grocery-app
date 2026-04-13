@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fresh Grocery - Your Daily Essentials</title>
+    <link rel="stylesheet" href="../Style/style.css">
+    <link rel="icon" type="image/x-icon" href="/UI/favicon.ico">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+       <a href="home.html" class="logo">
+            <img src="/UI/favicon.ico" alt="Logo" class="logo-img">
+            Fresh Grocery
+        </a>        <div class="nav-links">
+            <a href="home.html" class="active">Home</a>
+            <a href="profile.html">My Profile</a>
+            <a href="cart.html">Cart (<span class="cart-count">0</span>)</a>
+        </div>
+        <div class="auth-links">
+            <a href="login.html" class="login-btn">Login</a>
+            <a href="register.html" class="register-btn">Register</a>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="container">
+        <!-- Hero Section -->
+        <section class="hero-section">
+            <h1>Welcome to Fresh Grocery</h1>
+            <p>Fresh fruits, vegetables, dairy and more delivered to your doorstep</p>
+        </section>
+
+        <!-- Category Filter -->
+        <div class="category-filter">
+            <!-- Categories will be loaded dynamically -->
+        </div>
+
+        <!-- Products Section -->
+        <h2 class="page-title">Our Products</h2>
+        <div id="productsGrid" class="products-grid">
+            <!-- Products will be loaded dynamically -->
+        </div>
+    </div>
+
+    <script src="../Script/app.js"></script>
+</body>
+</html>
